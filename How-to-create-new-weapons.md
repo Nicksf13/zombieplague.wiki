@@ -1,5 +1,9 @@
-As I said, Zombie plague was designed to be very simple to add new content
+1. Go to 'zombieplague/gamemode/weapons' folder
+2. Create a new .lua file (Example: mynewweapon.lua)
+3. Inside the .lua override the 'Weapon' variable with a new  [Weapon Object](https://github.com/Nicholas-Fuchs/zombieplague/wiki/Weapon-Object) and change as your will
 
-First thing that you had to do to add new weapons is go to folder zombieplague/gamemode/weapons
-
-There you will need to create a new file with the weapon object structure
+Example (mynewweapon.lua content):
+Weapon.PrettyName = "M416"
+Weapon.WeaponID = "m9k_m416"
+Weapon.DamageMultiplier = 0.7
+Weapon.WeaponType = WEAPON_PRIMARY
