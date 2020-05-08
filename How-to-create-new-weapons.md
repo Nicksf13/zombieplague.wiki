@@ -6,5 +6,5 @@
 ***  
 Weapon.PrettyName = "My new Weapon" --Weapon's name   
 Weapon.WeaponID = "my_new_weapon" --Weapon's ID   
-Weapon.DamageMultiplier = 0.7 -- Damage amplifier (Or reducer)   
+Weapon.DamageMultiplier = 0.7 -- Weapon's damage * 0.7 (70%)   
 Weapon.WeaponType = WEAPON_PRIMARY -- Weapon Type
